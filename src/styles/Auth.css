@@ -1,0 +1,114 @@
+.auth-container { 
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.signupform {
+ margin-top: 180PX;
+  
+}
+
+
+form {
+  background: #111;
+  padding-right: 50px;
+  padding-left: 40px;
+  border-radius: 20px;
+  width: 260px;
+  
+}
+
+h4 {
+  color: #ff4da6;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+label {
+  color: white;
+  display:block;
+  margin-top: 10px;
+  font-size: 14px;
+  
+}
+
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #222;
+  color: white;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+
+button {
+  width: 100%;
+
+  padding: 8px;
+  margin-top: 20px;
+  background: #ff4da6;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  
+}
+
+
+p {
+  color: white;
+  text-align: center;
+}
+
+
+.link {
+  color: #ff4da6;
+  
+}
+
+.gender {
+  display: flex;
+  gap: 100px;
+  margin-top: 5px;
+  margin-bottom: 22px;
+  
+}
+
+.gender-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  
+}
+.gender-option input {
+  width: 15px;
+  height: 15px;
+  margin: 3px;
+  accent-color: #ff4da6;
+
+}
+
+
+.agree {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.agree input  {
+  width: 16px;
+  height: 16px;
+  margin: 0%;
+  flex-shrink: 0;
+  accent-color: #ff4da6;
+}

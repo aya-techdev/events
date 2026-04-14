@@ -1,0 +1,157 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+body{
+  margin: 0;
+    background-color: black ;
+    color :  #ffffff;
+}
+
+
+.welcom-home{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  color :#ffa7d3;
+    display: flex;
+    justify-content: center;
+    margin-top: 6px;
+
+}
+.Have{
+  font-family: "Hedvig Letters Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  color :#EC4899;
+    display: flex;
+    justify-content: center;
+}
+
+.playfair{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight:100;
+  font-style: italic;
+}
+.row {
+    display: flex;
+    justify-content: center;      
+    height: auto;            
+}
+.what-div{
+    width: 300px;
+    height: 105px;
+    text-align: center;
+}
+#home-find{
+    color: #eae6e65b;
+     display: flex;
+    justify-content: center;  
+}
+.searchbar {
+  display: flex ;
+  justify-content: center;
+  padding: 0px 20px;
+  
+}
+
+.search-input {
+  
+  width: 70%;
+  border-radius: 50px;
+  border: 1px solid #252525;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  outline: none;
+  background:#ec489a9f;
+  color: white;
+  font-size: 16px;
+}
+
+::placeholder {
+  text-align: center;
+}
+
+.lab input[type="checkbox"] {
+  display: none;
+}
+
+.button-style {
+  display: inline-block;
+  padding: 5px 15px;
+  border: 1px solid #252525;
+  background-color: #000000;
+  border-radius: 20px;
+  margin: 3px;
+  text-align: center ;
+}
+#btn-grp{
+display: flex;
+justify-content: center;
+}
+.button-style:hover {
+  background-color: #ec489a72;
+}
+input[type="checkbox"]:checked + .button-style {
+  background-color: #EC4899; 
+  border-color: #34002a;
+}
+
+
+.row-events {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+ 
+}
+
+.events-title {
+  color: white;
+  margin-bottom: 30px;
+}
+
+
+.events-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.event-card {
+  width: 200px;
+  border: 1px solid #ec4899;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  background: #111;
+}
+
+.event-card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 220px;
+}
+
+.event-card h3 {
+  color: white;
+  margin-top: 10px;
+}
+
+.event-card :hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ec4899;
+}
+
+
+
+
+
+
+
+
+
